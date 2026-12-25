@@ -4,7 +4,7 @@
 어느 쪽이든 데이터부터 들여다보는 편이라 증강·정제·분류처럼 데이터를 다루는 일을 가장 많이 맡았습니다.
 
 [![Email](https://img.shields.io/badge/ssongsuvin@naver.com-0F766E?style=flat-square&logo=naver&logoColor=white)](mailto:ssongsuvin@naver.com)
-[![Velog](https://img.shields.io/badge/velog-@suvinn-20C997?style=flat-square&logo=velog&logoColor=white)](https://velog.io/@suvinn/posts)
+[![Blog](https://img.shields.io/badge/blog-Lemma_by_Lemma-2F5D8A?style=flat-square&logo=githubpages&logoColor=white)](https://suvinn.github.io/)
 
 <br>
 
@@ -60,4 +60,4 @@
 
 ### 🧩 SOLVED.AC
 
-[![suvin6603's solved.ac stats](https://github-readme-solvedac.hyp3rflow.vercel.app/api/?handle=suvin6603)](https://solved.ac/profile/suvin6603)
+[![suvin6603's solved.ac stats](https://mazassumnida.wtf/api/v2/generate_badge?boj=suvin6603)](https://solved.ac/profile/suvin6603)
