@@ -1,7 +1,7 @@
 ## 송수빈 · suvinn
 
-부스트캠프 AI Tech에서 NLP 모델을, SSAFY에서 AI 서비스 백엔드를 만들었습니다.  
-어느 쪽이든 데이터부터 들여다보는 편이라 증강·정제·분류처럼 데이터를 다루는 일을 가장 많이 맡았습니다.
+수학을 전공했고, 데이터와 LLM으로 서비스를 만듭니다.  
+LLM에 맡길 일과 코드로 계산할 일을 먼저 나누고, 최종 판단은 사람에게 남깁니다.
 
 [![Email](https://img.shields.io/badge/ssongsuvin@naver.com-0F766E?style=flat-square&logo=naver&logoColor=white)](mailto:ssongsuvin@naver.com)
 [![Blog](https://img.shields.io/badge/blog-Lemma_by_Lemma-2F5D8A?style=flat-square&logo=githubpages&logoColor=white)](https://suvinn.github.io/)
@@ -10,24 +10,39 @@
 
 ### 🧭 JOURNEY
 
+- **2026.12 – 현재** · KT그룹 AI+ Academy · AX전략 기획 및 멀티 에이전트 서비스 개발 과정
 - **2026.07 – 2026.08** · 하나은행 AI/ICT 체험형 인턴 우수 수료자 선정
 - **2026.01 – 2026.06** · 삼성 청년 SW·AI 아카데미 15기 1학기 이수
 - **2025.07 – 2025.08** · SK AI Dream Camp 중급 우수 학습자 선정
 - **2024.08 – 2025.02** · 네이버 부스트캠프 AI Tech 7기 NLP 트랙
+- **2019.03 – 2026.02** · 경희대학교 이과대학 수학과 졸업
 
 <br>
 
 ### 🗂️ PROJECTS
 
-| 기간 | 프로젝트명 | 주관 | 내용 |
-|---|---|---|---|
-| `2026.09` | [**사주 기반 공공체육 강좌 추천**](https://github.com/suvinn/make-your-sports) | 국민체육진흥공단 공공데이터 활용 경진대회 | 사주 오행과 자연어로 입력한 지역·요일·시간·예산 조건에 맞춰 동네 공공체육시설 강좌를 추천하는 웹 서비스 |
-| `2026.05 - 2026.06` | [**WIDN Math: 중학 수학 AI 코치**](https://github.com/suvinn/ai-math-coach) | 삼성 청년 SW·AI 아카데미 | 중2 수학 풀이 결과로 유형별 약점을 분석하고 보완 문제 추천과 풀이 챗봇을 제공하는 학습 서비스 |
-| `2025.01 - 2025.02` | [**CLOVISTA: 인플루언서 지원 AI 서비스**](https://github.com/suvinn/clovista) | 네이버 클라우드 기업연계 해커톤 | HyperCLOVA X로 채널 분석, 댓글 반응, 논란 가능성을 진단해 주는 인플루언서 지원 서비스 |
-| `2024.11` | [**수능형 문제풀이 모델**](https://github.com/suvinn/boostcamp-ksat-solver) | 네이버 커넥트재단 | 한국어 수능형 문제를 푸는 언어모델을 파인튜닝해 정확도를 높이는 대회 |
-| `2024.11` | [**뉴스기사 주제 분류 (Data-Centric)**](https://github.com/suvinn/boostcamp-datacentric) | 네이버 커넥트재단 | 노이즈와 라벨 오류가 섞인 뉴스 헤드라인 데이터를 고쳐 모델 수정 없이 주제 분류 성능을 높이는 대회 |
-| `2024.10` | [**오픈도메인 질의응답 (ODQA)**](https://github.com/suvinn/boostcamp-odqa) | 네이버 커넥트재단 | 위키 문서에서 관련 문단을 검색하고 답을 추출해 질문에 답하는 질의응답 모델 |
-| `2024.09` | [**문장 간 유사도 측정 (STS)**](https://github.com/suvinn/boostcamp-sts) | 네이버 커넥트재단 | 두 한국어 문장의 의미 유사도를 0~5점으로 예측하는 모델 |
+| 프로젝트 | 내용 | 설계 포인트 |
+|---|---|---|
+| [**credit-risk-from-scratch**](https://github.com/suvinn/credit-risk-from-scratch)<br>`2026.12~` | 개인 신용대출의 부도 확률(PD) 모형을 수식부터 직접 구현하는 프로젝트 ([개발 일지](https://suvinn.github.io/categories/credit-risk-from-scratch/))<br>**개인** | 핵심 지표를 라이브러리 없이 구현하고, 라이브러리 결과와 대조하는 것이 목표 |
+| [**채움**](https://github.com/suvinn/chaeum-daegu)<br>`2026.11` | 마을 협동조합의 활동 기록으로 기관별 보고 서식 초안을 만드는 서류비서 시제품<br>**3인 팀 · 데이터 분석, 서식별 초안 담당** | 초안 문장은 LLM이 쓰고, 횟수·인원 집계와 숫자 대조는 코드가 처리 |
+| [**하루국대**](https://github.com/suvinn/harugukdae)<br>`2026.11` | 공공 체육시설의 빈 시간대를 학교 현장체험학습과 잇는 서비스 시제품 ([시연](https://suvinn.github.io/harugukdae/))<br>**개인** | 학생 수요를 먼저 모으고, 기준 인원을 넘는 종목만 개설 |
+| [**공공체육 강좌 추천**](https://github.com/suvinn/make-your-sports)<br>`2026.09~10` | 자연어로 적은 지역·요일·시간·예산에 맞는 공공체육 강좌를 찾는 웹 서비스 (2026.10 데이터 기준)<br>**개인** | LLM은 문장을 검색 조건으로만 바꾸고, 종목 선택과 강좌 매칭은 규칙으로 처리 |
+| [**대구 정Check**](https://github.com/suvinn/daegu-jeongcheck)<br>`2026.08~09` | 정책을 말로 입력하면 실제 데이터로 계산해 보고서와 지도를 만드는 정책 검토 도구<br>**4인 팀 · AI 서버 담당** | LLM이 분석 계획을 내면 사람이 승인하고, 수치는 서버 도구가 계산 |
+| [**WIDN Math**](https://github.com/suvinn/ai-math-coach)<br>`2026.05~06` | 중2 수학 풀이 결과로 약점 유형을 찾아 보완 문제를 추천하는 학습 서비스<br>**2인 팀 · 백엔드, 데이터, AI 담당** | 피드백과 챗봇은 LLM이, 약점 집계와 유사 문제 검색은 코드가 처리 |
+| [**CLOVISTA**](https://github.com/suvinn/clovista)<br>`2025.01~02` | HyperCLOVA X로 채널과 댓글 반응, 논란 가능성을 분석하는 인플루언서 지원 서비스<br>**6인 팀 · 댓글·논란 분석 실험, 백엔드 일부 담당** | 논란 가능성과 함께 유형별 과거 논란 사례를 제시 |
+
+<details>
+<summary><b>부스트캠프 AI Tech 리더보드 대회</b> (6인 팀)</summary>
+<br>
+
+| 기간 | 프로젝트 | 담당 | Private<br>(최종) | Public | 팀 수 |
+|---|---|---|:-:|:-:|:-:|
+| `2024.11` | [**수능형 문제풀이 모델**](https://github.com/suvinn/boostcamp-ksat-solver) | EDA, 외부 시험 데이터 증강, 학습 실험 | 5위 | 3위 | 15 |
+| `2024.11` | [**뉴스기사 주제 분류**](https://github.com/suvinn/boostcamp-datacentric) | Gemma2 생성 증강, Cleanlab 재라벨링 | 5위 | 3위 | 15 |
+| `2024.10` | [**오픈도메인 질의응답**](https://github.com/suvinn/boostcamp-odqa) | Reader 모델 학습, 오답 상관관계 기반 앙상블 | 2위 | 4위 | 16 |
+| `2024.09` | [**문장 간 유사도 측정**](https://github.com/suvinn/boostcamp-sts) | 데이터 증강 | 4위 | 11위 | 16 |
+
+</details>
 
 <br>
 
